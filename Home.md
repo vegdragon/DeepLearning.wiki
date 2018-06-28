@@ -27,7 +27,7 @@ https://distill.pub/2017/momentum/
 
 # Algorithms
 ## KNN
-[K Nearest Neighbor (kNN) Algorithm | R Programming | Data Prediction Algorithm](https://www.youtube.com/watch?v=lDCWX6vCLFA)
+[K Nearest Neighbor (kNN) Algorithm | R Programming | Data Prediction Algorithm](https://www.youtube.com/watch?v=lDCWX6vCLFA)<br>
 [Resource Link](https://archive.ics.uci.edu/ml/datasets.html)
 
 
