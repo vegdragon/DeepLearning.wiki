@@ -27,7 +27,7 @@ https://distill.pub/2017/momentum/
 
 # Algorithms
 ## KNN
+[KNN Algorithm - How KNN Algorithm Works With Example | Data Science For Beginners | Simplilearn](https://www.youtube.com/watch?v=4HKqjENq9OU&frags=pl%2Cwn)<br>
 [K Nearest Neighbor (kNN) Algorithm | R Programming | Data Prediction Algorithm](https://www.youtube.com/watch?v=lDCWX6vCLFA)<br>
 [Resource Link](https://archive.ics.uci.edu/ml/datasets.html)
-
 
